@@ -1,1 +1,0 @@
-[Link](https://github.com/caserec/CaseRecommender/edit/master/README.md)
