@@ -1,0 +1,1 @@
+© 2018. Case Recommender (MIT License)
