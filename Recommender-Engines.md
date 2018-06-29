@@ -31,11 +31,14 @@ Ratings are a popular kind of explicit feedback. Users assess how much they like
 
 - Item-MSMF
 
-Run Rating Prediction Algorithm (E.g: ItemKNN)
+
+***
+_Run Rating Prediction Algorithm (E.g: ItemKNN)_
 
 `>> from caserec.recommenders.rating_prediction.itemknn import ItemKNN`
 
 `>> ItemKNN(train_file, test_file).compute()`
+***
 
 ## Item Recommendation
 
@@ -65,10 +68,10 @@ In the item recommendation task, the system constructs a list of items which are
 
 - Ensemble Methods
 
-
+***
 _Run Item Recommendation Algorithm (E.g: ItemKNN)_
 
 `>> from caserec.recommenders.item_recommendation.itemknn import ItemKNN`
 
 `>> ItemKNN(train_file, test_file).compute()`
-
+***
