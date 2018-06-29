@@ -59,3 +59,9 @@ In the item recommendation task, the system constructs a list of items which are
 
 - Ensemble Methods
 
+
+_Run Item Recommendation Algorithm (E.g: ItemKNN)_
+
+`>> from caserec.recommenders.item_recommendation.itemknn import ItemKNN`
+`>> ItemKNN(train_file, test_file).compute()`
+
