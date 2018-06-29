@@ -31,6 +31,12 @@ Ratings are a popular kind of explicit feedback. Users assess how much they like
 
 - Item-MSMF
 
+Run Rating Prediction Algorithm (E.g: ItemKNN)
+
+`>> from caserec.recommenders.rating_prediction.itemknn import ItemKNN`
+
+`>> ItemKNN(train_file, test_file).compute()`
+
 ## Item Recommendation
 
 In the item recommendation task, the system constructs a list of items which are more likely to be preferred by a given user. Usually in the item recommendation scenario the user's feedback is implicit, which means that his preferences on items are unobservable \cite{Liu2009}. For example, in the movie recommendation task, the number of times a user watches a movie is observable (i.e., implicit feedback) but not his explicit preference rating about the movie (i.e., explicit feedback). Recommendation models are then built based on some pre-defined preference assumptions, e.g., the more times a user watches a movie, the more he/ she likes it. Such assumptions may not accurately describe users’ preferences. Moreover, the observed user-item interaction data are generally sparse, which makes the preference modeling even more challenging. As a result, existing solutions often deliver unsatisfactory recommendation accuracies. Case Recommender contains:
@@ -63,5 +69,6 @@ In the item recommendation task, the system constructs a list of items which are
 _Run Item Recommendation Algorithm (E.g: ItemKNN)_
 
 `>> from caserec.recommenders.item_recommendation.itemknn import ItemKNN`
+
 `>> ItemKNN(train_file, test_file).compute()`
 
